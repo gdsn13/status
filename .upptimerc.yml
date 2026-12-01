@@ -1,31 +1,101 @@
-# Change these first
-owner: upptime # Your GitHub organization or username, where this repository lives
-repo: upptime # The name of this repository
+owner: gdsn13
+repo: status
+
+assignees:
+  - gdsn13
 
 sites:
-  - name: Google
-    url: https://www.google.com
-  - name: Wikipedia
-    url: https://en.wikipedia.org
-  - name: Hacker News
-    url: https://news.ycombinator.com
-  - name: Secret Site
-    url: $SECRET_SITE
+  - name: gayssot-recouvrement.com
+    url: https://gayssot-recouvrement.com/
+  - name: geaplast.com
+    url: https://geaplast.com/
+  - name: odevie.org
+    url: https://odevie.org/
+  - name: lexi.odevie.org
+    url: https://lexi.odevie.org/
+  - name: lexifront.odevie.org
+    url: https://lexifront.odevie.org/
+  - name: stats.odevie.org
+    url: https://stats.odevie.org/
+  - name: techplus.odevie.org
+    url: https://techplus.odevie.org/
+  - name: rallycross-dreux.fr
+    url: https://rallycross-dreux.fr/
+  - name: myyt.trafic-affluence.com
+    url: https://myyt.trafic-affluence.com/
+  - name: acps-salledebain.fr
+    url: https://acps-salledebain.fr/
+  - name: afipp.org
+    url: https://afipp.org/
+  - name: alandurand.fr
+    url: https://alandurand.fr/
+  - name: assela-sellerie.com
+    url: https://assela-sellerie.com/
+  - name: assela-solaire.com
+    url: https://assela-solaire.com/
+  - name: bastien-boutareaud.com
+    url: https://bastien-boutareaud.com/
+  - name: beatricegiorgettipsicologa.it
+    url: https://beatricegiorgettipsicologa.it/
+  - name: cave-passionnes.fr
+    url: https://cave-passionnes.fr/
+  - name: chardon-freres.fr
+    url: https://chardon-freres.fr/
+  - name: cuisines-conseils.fr
+    url: https://cuisines-conseils.fr/
+  - name: detours-savoir-faire.fr
+    url: https://detours-savoir-faire.fr/
+  - name: eternel-retour.fr
+    url: https://eternel-retour.fr/
+  - name: groupechabaud.com
+    url: https://groupechabaud.com/
+  - name: joelollivier-eurl.fr
+    url: https://joelollivier-eurl.fr/
+  - name: lafermeviticole.fr
+    url: https://lafermeviticole.fr/
+  - name: leonpean.com
+    url: https://leonpean.com/
+  - name: shiningstudio.pro
+    url: https://shiningstudio.pro/
+  - name: stephanecouchet.com
+    url: https://stephanecouchet.com/
+  - name: ateliershibui.fr
+    url: https://ateliershibui.fr/
+  - name: benjamin-elec.fr
+    url: https://benjamin-elec.fr/
+  - name: businessaviation.eu
+    url: https://businessaviation.eu/
+  - name: creation-k.com
+    url: https://creation-k.com/
+  - name: impactwater.com
+    url: https://impactwater.com/
+  - name: procamex.org
+    url: https://procamex.org/
+  - name: rallycrossfrance.com
+    url: https://rallycrossfrance.com/
+  - name: rx.trafic-affluence.com
+    url: https://rx.trafic-affluence.com/
+  - name: scierie-des-entremonts.fr
+    url: https://scierie-des-entremonts.fr/
+  - name: scierie.trafic-affluence.com
+    url: https://scierie.trafic-affluence.com/
+  - name: snuter72-fsu.fr
+    url: https://snuter72-fsu.fr/
+  - name: synergiesdcf.fr
+    url: https://synergiesdcf.fr/
+  - name: toupine-cabesselle.com
+    url: https://toupine-cabesselle.com/
+  - name: trafic-affluence.com
+    url: https://trafic-affluence.com/
 
 status-website:
-  # Add your custom domain name, or remove the `cname` line if you don't have a domain
-  # Uncomment the `baseUrl` line if you don't have a custom domain and add your repo name there
-  cname: demo.upptime.js.org
-  # baseUrl: /your-repo-name
+  baseUrl: /status
   logoUrl: https://raw.githubusercontent.com/upptime/upptime.js.org/master/static/img/icon.svg
-  name: Upptime
-  introTitle: "**Upptime** is the open-source uptime monitor and status page, powered entirely by GitHub."
-  introMessage: This is a sample status page which uses **real-time** data from our [GitHub repository](https://github.com/upptime/upptime). No server required — just GitHub Actions, Issues, and Pages. [**Get your own for free**](https://github.com/upptime/upptime)
+  name: Statut des sites
+  introTitle: "**Statut des sites**"
+  introMessage: Disponibilité des sites hébergés sur o2switch, vérifiée toutes les 5 minutes.
   navbar:
-    - title: Status
+    - title: Statut
       href: /
     - title: GitHub
       href: https://github.com/$OWNER/$REPO
-
-# Upptime also supports notifications, assigning issues, and more
-# See https://upptime.js.org/docs/configuration
