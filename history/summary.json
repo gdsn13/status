@@ -41,18 +41,18 @@
     "icon": "https://icons.duckduckgo.com/ip3/odevie.org.ico",
     "slug": "odevie-org",
     "status": "down",
-    "uptime": "7.89%",
-    "uptimeDay": "7.89%",
-    "uptimeWeek": "7.89%",
-    "uptimeMonth": "7.89%",
-    "uptimeYear": "7.89%",
+    "uptime": "3.31%",
+    "uptimeDay": "3.31%",
+    "uptimeWeek": "3.31%",
+    "uptimeMonth": "3.31%",
+    "uptimeYear": "3.31%",
     "time": 0,
     "timeDay": 0,
     "timeWeek": 0,
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-01": 2
+      "2026-12-01": 6
     }
   },
   {
@@ -114,19 +114,19 @@
     "url": "https://techplus.odevie.org/",
     "icon": "https://icons.duckduckgo.com/ip3/techplus.odevie.org.ico",
     "slug": "techplus-odevie-org",
-    "status": "down",
-    "uptime": "11.22%",
-    "uptimeDay": "11.22%",
-    "uptimeWeek": "11.22%",
-    "uptimeMonth": "11.22%",
-    "uptimeYear": "11.22%",
-    "time": 0,
-    "timeDay": 0,
-    "timeWeek": 0,
-    "timeMonth": 0,
-    "timeYear": 0,
+    "status": "up",
+    "uptime": "24.43%",
+    "uptimeDay": "24.43%",
+    "uptimeWeek": "24.43%",
+    "uptimeMonth": "24.43%",
+    "uptimeYear": "24.43%",
+    "time": 1199,
+    "timeDay": 1199,
+    "timeWeek": 1199,
+    "timeMonth": 1199,
+    "timeYear": 1199,
     "dailyMinutesDown": {
-      "2026-12-01": 2
+      "2026-12-01": 5
     }
   },
   {
@@ -423,18 +423,18 @@
     "icon": "https://icons.duckduckgo.com/ip3/lafermeviticole.fr.ico",
     "slug": "lafermeviticole-fr",
     "status": "down",
-    "uptime": "21.59%",
-    "uptimeDay": "21.59%",
-    "uptimeWeek": "21.59%",
-    "uptimeMonth": "21.59%",
-    "uptimeYear": "21.59%",
+    "uptime": "6.56%",
+    "uptimeDay": "6.56%",
+    "uptimeWeek": "6.56%",
+    "uptimeMonth": "6.56%",
+    "uptimeYear": "6.56%",
     "time": 0,
     "timeDay": 0,
     "timeWeek": 0,
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-01": 1
+      "2026-12-01": 5
     }
   },
   {
