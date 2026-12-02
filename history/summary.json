@@ -40,19 +40,20 @@
     "url": "https://odevie.org/",
     "icon": "https://icons.duckduckgo.com/ip3/odevie.org.ico",
     "slug": "odevie-org",
-    "status": "down",
-    "uptime": "3.31%",
-    "uptimeDay": "3.31%",
-    "uptimeWeek": "3.31%",
-    "uptimeMonth": "3.31%",
-    "uptimeYear": "3.31%",
-    "time": 0,
-    "timeDay": 0,
-    "timeWeek": 0,
-    "timeMonth": 0,
-    "timeYear": 0,
+    "status": "up",
+    "uptime": "0.24%",
+    "uptimeDay": "0.24%",
+    "uptimeWeek": "0.24%",
+    "uptimeMonth": "0.24%",
+    "uptimeYear": "0.24%",
+    "time": 1495,
+    "timeDay": 1495,
+    "timeWeek": 1495,
+    "timeMonth": 1495,
+    "timeYear": 1495,
     "dailyMinutesDown": {
-      "2026-12-01": 6
+      "2026-12-02": 680,
+      "2026-12-01": 677
     }
   },
   {
@@ -114,19 +115,19 @@
     "url": "https://techplus.odevie.org/",
     "icon": "https://icons.duckduckgo.com/ip3/techplus.odevie.org.ico",
     "slug": "techplus-odevie-org",
-    "status": "up",
-    "uptime": "24.43%",
-    "uptimeDay": "24.43%",
-    "uptimeWeek": "24.43%",
-    "uptimeMonth": "24.43%",
-    "uptimeYear": "24.43%",
+    "status": "down",
+    "uptime": "99.82%",
+    "uptimeDay": "99.82%",
+    "uptimeWeek": "99.82%",
+    "uptimeMonth": "99.82%",
+    "uptimeYear": "99.82%",
     "time": 1199,
     "timeDay": 1199,
     "timeWeek": 1199,
     "timeMonth": 1199,
     "timeYear": 1199,
     "dailyMinutesDown": {
-      "2026-12-01": 5
+      "2026-12-02": 2
     }
   },
   {
@@ -423,18 +424,19 @@
     "icon": "https://icons.duckduckgo.com/ip3/lafermeviticole.fr.ico",
     "slug": "lafermeviticole-fr",
     "status": "down",
-    "uptime": "6.56%",
-    "uptimeDay": "6.56%",
-    "uptimeWeek": "6.56%",
-    "uptimeMonth": "6.56%",
-    "uptimeYear": "6.56%",
+    "uptime": "0.03%",
+    "uptimeDay": "0.03%",
+    "uptimeWeek": "0.03%",
+    "uptimeMonth": "0.03%",
+    "uptimeYear": "0.03%",
     "time": 0,
     "timeDay": 0,
     "timeWeek": 0,
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-01": 5
+      "2026-12-02": 683,
+      "2026-12-01": 676
     }
   },
   {
