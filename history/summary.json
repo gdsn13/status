@@ -41,11 +41,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/odevie.org.ico",
     "slug": "odevie-org",
     "status": "up",
-    "uptime": "86.31%",
+    "uptime": "86.43%",
     "uptimeDay": "100.00%",
-    "uptimeWeek": "86.31%",
-    "uptimeMonth": "86.31%",
-    "uptimeYear": "86.31%",
+    "uptimeWeek": "86.43%",
+    "uptimeMonth": "86.43%",
+    "uptimeYear": "86.43%",
     "time": 1693,
     "timeDay": 2409,
     "timeWeek": 1693,
@@ -97,18 +97,20 @@
     "url": "https://stats.odevie.org/",
     "icon": "https://icons.duckduckgo.com/ip3/stats.odevie.org.ico",
     "slug": "stats-odevie-org",
-    "status": "up",
-    "uptime": "100.00%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "100.00%",
+    "status": "down",
+    "uptime": "99.98%",
+    "uptimeDay": "99.86%",
+    "uptimeWeek": "99.98%",
+    "uptimeMonth": "99.98%",
+    "uptimeYear": "99.98%",
     "time": 2903,
     "timeDay": 7128,
     "timeWeek": 2903,
     "timeMonth": 2903,
     "timeYear": 2903,
-    "dailyMinutesDown": {}
+    "dailyMinutesDown": {
+      "2026-12-08": 2
+    }
   },
   {
     "name": "techplus.odevie.org",
@@ -116,11 +118,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/techplus.odevie.org.ico",
     "slug": "techplus-odevie-org",
     "status": "down",
-    "uptime": "25.12%",
+    "uptime": "24.90%",
     "uptimeDay": "54.60%",
-    "uptimeWeek": "25.12%",
-    "uptimeMonth": "25.12%",
-    "uptimeYear": "25.12%",
+    "uptimeWeek": "24.90%",
+    "uptimeMonth": "24.90%",
+    "uptimeYear": "24.90%",
     "time": 1463,
     "timeDay": 1956,
     "timeWeek": 1463,
@@ -133,7 +135,7 @@
       "2026-12-07": 703,
       "2026-12-06": 1440,
       "2026-12-05": 1440,
-      "2026-12-08": 546
+      "2026-12-08": 636
     }
   },
   {
@@ -441,7 +443,7 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-08": 596,
+      "2026-12-08": 686,
       "2026-12-07": 1440,
       "2026-12-06": 1440,
       "2026-12-05": 1440,
