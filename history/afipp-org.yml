@@ -1,7 +1,7 @@
 url: https://afipp.org/
-status: up
-code: 200
-responseTime: 1759
-lastUpdated: 2026-12-19T01:56:24.447Z
+status: down
+code: 503
+responseTime: 483
+lastUpdated: 2026-12-19T13:08:01.863Z
 startTime: 2026-12-01T12:43:26.260Z
 generator: Upptime <https://github.com/upptime/upptime>
