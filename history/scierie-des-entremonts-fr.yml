@@ -1,7 +1,7 @@
 url: https://scierie-des-entremonts.fr/
-status: up
-code: 200
-responseTime: 2129
-lastUpdated: 2026-12-19T01:57:37.109Z
+status: down
+code: 503
+responseTime: 484
+lastUpdated: 2026-12-19T13:14:38.018Z
 startTime: 2026-12-01T12:44:41.910Z
 generator: Upptime <https://github.com/upptime/upptime>
