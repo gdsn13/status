@@ -1,7 +1,7 @@
 url: https://chardon-freres.fr/
-status: up
-code: 200
-responseTime: 1344
-lastUpdated: 2026-12-28T02:43:01.228Z
+status: down
+code: 503
+responseTime: 489
+lastUpdated: 2026-12-28T21:38:00.159Z
 startTime: 2026-12-01T12:43:38.623Z
 generator: Upptime <https://github.com/upptime/upptime>
