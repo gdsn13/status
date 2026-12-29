@@ -1,7 +1,7 @@
 url: https://stats.odevie.org/
-status: down
-code: 503
-responseTime: 518
-lastUpdated: 2026-12-28T21:34:51.593Z
+status: up
+code: 200
+responseTime: 10385
+lastUpdated: 2026-12-29T03:58:38.536Z
 startTime: 2026-12-01T12:43:01.554Z
 generator: Upptime <https://github.com/upptime/upptime>
