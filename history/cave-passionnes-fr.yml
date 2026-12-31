@@ -1,7 +1,7 @@
 url: https://cave-passionnes.fr/
-status: up
-code: 200
-responseTime: 805
-lastUpdated: 2026-12-31T03:29:24.453Z
+status: down
+code: 503
+responseTime: 261
+lastUpdated: 2026-12-31T22:53:24.825Z
 startTime: 2026-12-01T12:43:37.567Z
 generator: Upptime <https://github.com/upptime/upptime>
