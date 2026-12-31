@@ -1,7 +1,7 @@
 url: https://businessaviation.eu/
-status: up
-code: 200
-responseTime: 3049
-lastUpdated: 2026-12-31T03:31:10.517Z
+status: down
+code: 503
+responseTime: 260
+lastUpdated: 2026-12-31T22:56:43.297Z
 startTime: 2026-12-01T12:44:28.121Z
 generator: Upptime <https://github.com/upptime/upptime>
