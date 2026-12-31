@@ -1,7 +1,7 @@
 url: https://lexifront.odevie.org/
-status: up
-code: 200
-responseTime: 1014
-lastUpdated: 2026-12-31T03:28:15.431Z
+status: down
+code: 503
+responseTime: 262
+lastUpdated: 2026-12-31T22:50:28.390Z
 startTime: 2026-12-01T12:43:00.738Z
 generator: Upptime <https://github.com/upptime/upptime>
